@@ -18,11 +18,36 @@
 ```bash
 git clone https://github.com/AlinaMavlekaeva/go-from-scratch-project-316.git
 cd go-from-scratch-project-316
+go mod download
 ```
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+### Сборка проекта
+
+```bash
+make build
+```
+
+### Запуск тестов
+
+```bash
+make test
+```
+
+### Запуск анализатора
+
+```bash
+make run URL=https://example.com
+```
+
+Результат анализа выводится в терминал в формате JSON.
+
+### Просмотр справки
+
+```bash
+go run ./cmd/hexlet-go-crawler --help
+```
 
 ---
 
